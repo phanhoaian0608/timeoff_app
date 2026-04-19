@@ -1,0 +1,42 @@
+ID,Request Date,Start Date,End Date,Amount,Status,Request Type,Detail
+52152,31 Dec 2025,2026-01-02,2026-01-02,8,Approved,Work from home," - Fri, Jan 2 : 8"
+52789,20 Jan 2026,2026-01-07,2026-01-07,8,Approved,Work from home," - Wed, Jan 7 : 8"
+52788,20 Jan 2026,2026-01-09,2026-01-09,8,Approved,Work from home," - Fri, Jan 9 : 8"
+52787,20 Jan 2026,2026-01-14,2026-01-14,8,Approved,Work from home," - Wed, Jan 14 : 8"
+52949,23 Jan 2026,2026-01-20,2026-01-20,4,Approved,Work from home," - Tue, Jan 20 : 4"
+52953,23 Jan 2026,2026-01-21,2026-01-21,0.5,Approved,Annual Leave - Local," - Wed, Jan 21 : 0.5"
+52951,23 Jan 2026,2026-01-21,2026-01-21,4,Approved,Work from home," - Wed, Jan 21 : 4"
+52952,23 Jan 2026,2026-01-23,2026-01-23,4,Approved,Work from home," - Fri, Jan 23 : 4"
+53387,03 Feb 2026,2026-01-28,2026-01-29,16,Approved,Work from home," - Wed, Jan 28 : 8
+ - Thu, Jan 29 : 8"
+53845,24 Feb 2026,2026-02-04,2026-02-05,16,Approved,Work from home," - Wed, Feb 4 : 8
+ - Thu, Feb 5 : 8"
+53844,24 Feb 2026,2026-02-06,2026-02-06,1,Approved,Annual Leave - Local," - Fri, Feb 6 : 1"
+53841,24 Feb 2026,2026-02-10,2026-02-11,16,Approved,Work from home," - Tue, Feb 10 : 8
+ - Wed, Feb 11 : 8"
+53843,24 Feb 2026,2026-02-12,2026-02-13,2,Approved,Annual Leave - Local," - Thu, Feb 12 : 1
+ - Fri, Feb 13 : 1"
+53840,24 Feb 2026,2026-02-23,2026-02-23,8,Approved,Work from home," - Mon, Feb 23 : 8"
+54933,25 Mar 2026,2026-02-27,2026-02-27,8,Approved,Work from home," - Fri, Feb 27 : 8"
+54398,10 Mar 2026,2026-03-05,2026-03-06,16,Approved,Work from home," - Thu, Mar 5 : 8
+ - Fri, Mar 6 : 8"
+54548,16 Mar 2026,2026-03-09,2026-03-12,16,Approved,Work from home," - Mon, Mar 9 : 8
+ - Tue, Mar 10 : 0
+ - Wed, Mar 11 : 0
+ - Thu, Mar 12 : 8"
+54791,20 Mar 2026,2026-03-17,2026-03-20,16,Approved,Work from home," - Tue, Mar 17 : 8
+ - Wed, Mar 18 : 0
+ - Thu, Mar 19 : 0
+ - Fri, Mar 20 : 8"
+55099,29 Mar 2026,2026-03-23,2026-03-23,0.5,Approved,Annual Leave - Local," - Mon, Mar 23 : 0.5"
+55098,29 Mar 2026,2026-03-24,2026-03-27,16,Approved,Work from home," - Tue, Mar 24 : 8
+ - Wed, Mar 25 : 0
+ - Thu, Mar 26 : 0
+ - Fri, Mar 27 : 8"
+55425,07 Apr 2026,2026-03-31,2026-04-03,16,Approved,Work from home," - Tue, Mar 31 : 8
+ - Wed, Apr 1 : 0
+ - Thu, Apr 2 : 0
+ - Fri, Apr 3 : 8"
+55518,10 Apr 2026,2026-04-08,2026-04-10,16,Approved,Work from home," - Wed, Apr 8 : 8
+ - Thu, Apr 9 : 0
+ - Fri, Apr 10 : 8"

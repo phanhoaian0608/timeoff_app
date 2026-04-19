@@ -1,0 +1,8 @@
+name,category,from,to,requested,status,timeoff,units,timeoff(days),date,amount,amount(days)
+An Phan Hoai,Work from home,2026-03-31,2026-04-03,2026-04-07,approved,16,hours,2.000,2026-03-31,8,1.000
+An Phan Hoai,Work from home,2026-03-31,2026-04-03,2026-04-07,approved,16,hours,2.000,2026-04-01,0,0.000
+An Phan Hoai,Work from home,2026-03-31,2026-04-03,2026-04-07,approved,16,hours,2.000,2026-04-02,0,0.000
+An Phan Hoai,Work from home,2026-03-31,2026-04-03,2026-04-07,approved,16,hours,2.000,2026-04-03,8,1.000
+An Phan Hoai,Work from home,2026-04-08,2026-04-10,2026-04-10,approved,16,hours,2.000,2026-04-08,8,1.000
+An Phan Hoai,Work from home,2026-04-08,2026-04-10,2026-04-10,approved,16,hours,2.000,2026-04-09,0,0.000
+An Phan Hoai,Work from home,2026-04-08,2026-04-10,2026-04-10,approved,16,hours,2.000,2026-04-10,8,1.000

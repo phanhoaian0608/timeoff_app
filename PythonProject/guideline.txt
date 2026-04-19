@@ -1,0 +1,15 @@
+1. Install Python
+- Go to the official Python website (https://www.python.org/downloads/) and download the latest version of Python for your operating system. Follow the installation instructions provided on the website.
+
+2. Install extension of Microsoft Edge
+- Install Cookie Editor
+
+3. Get cookies
+- Open Microsoft Edge and navigate to the website for which you want to get the cookies.
+- Click on the Cookie Editor extension icon in the toolbar.
+- Click on Export -> Export as Header String
+- Paste it into cookie.txt
+
+4. Run the Python script
+- Open a terminal or command prompt and navigate to the directory where you saved the Python script (e.g., script.py).
+- Run the script using the command: python getdata.py
